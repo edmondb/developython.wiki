@@ -1,7 +1,7 @@
 ### Lectures
 
 * __September 21 (2-5pm)__ - Python Intro
-  * [run Python interpreter (30 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/00_General_Remarks/PBC2016_OneDay_Intro.ipynb)
+  * [Python code & interpreter (30 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/00_General_Remarks/PBC2016_OneDay_Intro.ipynb)
   * [data structures (30 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/03_List_Tuple_Dict/PBC2016_ListDictionaryTuples.ipynb)
   * [basic file I/O (30 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/05_File_IO/PBC2016_File_IO.ipynb)
   * [loops/conditionals (30 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_01/02_Conditionals_Loops/PBC20161d_ConditionalLoops.ipynb)
