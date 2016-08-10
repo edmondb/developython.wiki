@@ -14,4 +14,7 @@
   * HDF-5 and h5py (30 min)
   * Basemap (30 min)
 * __October 12 (2-5pm)__ - arcPy
-* __October 20 (3-5pm)__ - Advanced?
+* __October 20 (3-5pm)__ - Advanced Topics (suggestions)
+  * Automation
+  * Multiprocessing
+  * OOP
