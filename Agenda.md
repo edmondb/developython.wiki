@@ -5,10 +5,10 @@
   * [Data Structures (30 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_01/02_data_structures.ipynb)
 
 * __September 28 (2-5pm)__ - Python Intro (Part 2)
-  * [File I/O (30 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_01/03_FileIO.ipynb)
-  * [Loops and Conditionals (30 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_01/04_conditionals_loops.ipynb)
-  * [numpy (45 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/02_Numpy/1DayBootCamp_Numpy.ipynb)
-  * [matplotlib (45 min)](http://github.com/JulesKouatchou/PBC2016/blob/master/Lectures/Day_02/03_Matplotlib/1DayBootCamp_Matplotlib.ipynb)
+  * [File I/O (30 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_02/03_FileIO.ipynb)
+  * [Loops and Conditionals (30 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_02/04_conditionals_loops.ipynb)
+  * [numpy (45 min)]()
+  * [matplotlib (45 min)]()
 
 * __ October 12 (2-5pm)__ - Scientific Programming with GDAL
   * GDAL (45 min)
