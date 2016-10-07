@@ -13,7 +13,7 @@
   * [matplotlib (45 min)]()
   * [GDAL (45 min)]()
 
-* __October 20 (3-4:30pm)__ - Earth Science Data
+* __TBD__ - Earth Science Data
   * [netCDF3/4 (30 min)]()
   * [HDF-5 and h5py (30 min)]()
   * [Basemap (30 min)]()
