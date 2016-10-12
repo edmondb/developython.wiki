@@ -10,8 +10,8 @@
   * [numpy (30 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_02/05_numpy.ipynb)
 
 * __October 12 (2-3:30pm)__ - Scientific Programming with GDAL
-  * [matplotlib (45 min)]()
-  * [GDAL (45 min)]()
+  * [matplotlib (45 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_03/01_matplotlib.ipynb)
+  * [GDAL (45 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_03/gdal/gdal.ipynb)
 
 * __TBD__ - Earth Science Data
   * [netCDF3/4 (30 min)]()
