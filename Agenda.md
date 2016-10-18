@@ -13,7 +13,7 @@
   * [matplotlib (30 min)](http://github.com/edmondb/developython/blob/master/Lectures/Week_03/01_matplotlib.ipynb)
   * [GDAL (1 hr)](http://github.com/edmondb/developython/blob/master/Lectures/Week_03/gdal/gdal.ipynb)
 
-* __October 27 ()__ - Earth Science Data
+* __October 27 (2:30-4pm)__ - Earth Science Data
   * [netCDF3/4 (30 min)]()
   * [HDF-5 and h5py (30 min)]()
   * [Basemap (30 min)]()
