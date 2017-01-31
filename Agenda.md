@@ -15,8 +15,8 @@
   * HDF5 and h5py
   * Basemap and cartopy
 
-* __February 24 (2-4pm)__ - Scientific Programming with GDAL
-  * GDAL
-
-* __March 3 (2-4pm)__ - Python with ArcGIS
+* __February 24 (2-4pm)__ - Python with ArcGIS
   * arcPy & automation
+
+* __March 3 (2-4pm)__ - Scientific Programming with GDAL
+  * GDAL
