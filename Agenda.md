@@ -18,5 +18,5 @@
 * __February 24 (2-4pm)__ - Scientific Programming with GDAL
   * GDAL
 
-* __March 3 (2-4pm) - Python with ArcGIS
+* __March 3 (2-4pm)__ - Python with ArcGIS
   * arcPy & automation
