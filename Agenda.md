@@ -16,7 +16,7 @@
   * Basemap and cartopy
 
 * __March 6 (3-5pm)__ - Python with ArcGIS
-  * arcPy & automation
+  * ArcPy & automation
 
 * __March 13 (3-5pm)__ - Scientific Programming with GDAL
   * GDAL
