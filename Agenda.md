@@ -1,11 +1,11 @@
 ### Lectures
 
-* __February 22 (2-4pm)__ - Python Intro (Part 1)
+* __February 22 (2-4pm)__ - [Python Intro (Part 1)](https://github.com/edmondb/developython/blob/master/Lectures/Week_01/week_1.ipynb)
   * Introduction - Python code & the Interpreter
   * Data Structures
-  * File I/O
 
 * __February 27 (3-5pm)__ - Python Intro (Part 2)
+  * File I/O
   * Loops and Conditionals
   * numpy
   * matplotlib
