@@ -8,7 +8,7 @@
   * Strings & the Print Statement
   * Formatting & Data Types
 
-* __February 27 (3-5pm)__ - Python Intro (Part 2)
+* __February 27 (3-5pm)__ - [Python Intro (Part 2)](https://github.com/edmondb/developython/blob/master/Lectures/Week_02/week_2.ipynb)
   * File I/O
   * Loops and Conditionals
   * numpy
