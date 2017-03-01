@@ -14,10 +14,9 @@
   * numpy
   * matplotlib
 
-* __March 1 (2-4pm)__ - Earth Science Data
-  * netCDF4
-  * HDF5 and h5py
-  * Basemap and cartopy
+* __March 1 (2-4pm)__ - [matplotlib and HDF](https://github.com/edmondb/developython/blob/master/Lectures/Week_03/week_3.ipynb)
+  * matplotlib
+  * HDF: h5py and netCDF4
 
 * __March 6 (3-5pm)__ - Python with ArcGIS
   * ArcPy & automation
