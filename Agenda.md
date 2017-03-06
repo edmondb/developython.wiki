@@ -18,7 +18,7 @@
   * matplotlib
   * HDF: h5py and netCDF4
 
-* __March 6 (3-5pm)__ - Python with ArcGIS
+* __March 6 (3-5pm)__ - [Python with ArcGIS](https://github.com/edmondb/developython/blob/master/Lectures/Week_04/week_4.ipynb)
   * ArcPy & automation
 
 * __March 13 (3-5pm)__ - Scientific Programming with GDAL
