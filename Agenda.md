@@ -21,5 +21,5 @@
 * __March 6 (3-5pm)__ - [Python with ArcGIS](https://github.com/edmondb/developython/blob/master/Lectures/Week_04/week_4.ipynb)
   * ArcPy & automation
 
-* __March 13 (3-5pm)__ - Scientific Programming with GDAL
+* __March 13 (3-5pm)__ - [Scientific Programming with GDAL](https://github.com/edmondb/developython/blob/master/Lectures/Week_05/week_5.ipynb)
   * GDAL
