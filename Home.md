@@ -19,4 +19,4 @@
     * matplotlib
 
 * __June 15 (3-4:30pm)__ - [Earth Science Applications]()
-  * Image Processing (GDAL & ArcPy)
+  * Image Processing (ArcPy)
