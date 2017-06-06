@@ -8,7 +8,6 @@
     * Imports
     * Strings & the Print Statement
     * Formatting & Data Types
-  * Installing dnnpy
 
 * __June 13 (3-4:30pm)__ - [Intro Continued]()
   * Intro to dnnpy
