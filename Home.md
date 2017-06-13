@@ -11,7 +11,7 @@
     * Data Types (iterables included)
     * Conditionals and Loops
 
-* __June 13 (3-4:30pm)__ - [Intro Continued]()
+* __June 13 (3-4:30pm)__ - [Intro Continued](https://github.com/edmondb/developython/blob/master/Lectures_201706/Week_02/intro_cont.ipynb)
   * Recap
   * File I/O
   * Scientific data application
