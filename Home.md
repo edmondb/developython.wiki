@@ -10,8 +10,6 @@
     * Formatting & Data Types
 
 * __June 13 (3-4:30pm)__ - [Intro Continued]()
-  * Intro to dnnpy
-  * Intro to Git
   * more Python programming
     * File I/O
     * Loops and Conditionals
